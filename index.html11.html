@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Parking System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-blobs">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark">P</span>
+        <span class="brand-name">SmartPark AI</span>
+      </a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#slots">Availability</a>
+        <a href="#book">Booking</a>
+        <a href="#pricing">Plans</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero reveal">
+    <div class="container">
+      <h1>Smart Parking Made Simple</h1>
+      <p>Real-time availability, seamless booking, and a hassle-free parking experience for modern cities.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#book">Get Started</a>
+        <a class="btn" href="#features">Explore Features</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features-section reveal">
+    <div class="container">
+      <div class="section-head center">
+        <h2>Built for the Future</h2>
+        <p>Experience the next generation of urban mobility with our smart parking infrastructure.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </div>
+          <h3>Real-time Tracking</h3>
+          <p>Live slot updates using AI-powered sensor technology.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          </div>
+          <h3>Instant Booking</h3>
+          <p>Reserve your preferred spot in seconds with one tap.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>Secure Access</h3>
+          <p>Encrypted digital passes for reliable entry and exit.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg"><path d="M18.88 15.58a3.87 3.87 0 0 1-7.76 0c0-2.14 1.73-3.88 3.88-3.88s3.88 1.74 3.88 3.88Z"></path><path d="M15 11.7V2"></path><path d="M12 2h6"></path><path d="M15 19.46v2.54"></path></svg>
+          </div>
+          <h3>EV Charging</h3>
+          <p>Dedicated bays equipped with high-speed charging ports.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg"><circle cx="16" cy="4" r="1"></circle><path d="m18 19 1-7-6 1"></path><path d="m5 8 3-3 5.5 2-2.36 4.57"></path><path d="M15.3 12a5 5 0 1 1-5.18 0"></path><path d="M15 19h3"></path></svg>
+          </div>
+          <h3>Accessibility First</h3>
+          <p>Priority parking zones designed for maximum inclusivity.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-svg"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          </div>
+          <h3>Smart Alerts</h3>
+          <p>Get notified about your session status and extensions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="legend reveal" aria-labelledby="legend-title">
+    <div class="container">
+      <h2 id="legend-title">Slot Status</h2>
+      <ul class="legend-list" role="list">
+        <li><span class="badge available"></span> Available</li>
+        <li><span class="badge reserved"></span> Reserved</li>
+        <li><span class="badge occupied"></span> Occupied</li>
+        <li><span class="badge accessible"></span> Accessible</li>
+        <li><span class="badge ev"></span> EV Charging</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="slots" class="slots reveal">
+    <div class="container">
+      <div class="section-head">
+        <h2>Parking Slots</h2>
+        <div class="filters" role="tablist">
+          <button class="chip selected" type="button">All</button>
+          <button class="chip" type="button">Ground</button>
+          <button class="chip" type="button">Level 1</button>
+          <button class="chip" type="button">Level 2</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="slot available reveal">
+          <div class="slot-top">
+            <span class="slot-id">A01</span>
+            <span class="slot-badge available">Available</span>
+          </div>
+          <div class="slot-features">
+            <span class="feature ev" title="EV Charging">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18.88 15.58a3.87 3.87 0 0 1-7.76 0c0-2.14 1.73-3.88 3.88-3.88s3.88 1.74 3.88 3.88Z"></path><path d="M15 11.7V2"></path><path d="M12 2h6"></path></svg>
+            </span>
+          </div>
+          <div class="slot-actions">
+            <a href="#book" class="btn tiny">Reserve</a>
+          </div>
+        </article>
+
+        <article class="slot reserved reveal">
+          <div class="slot-top">
+            <span class="slot-id">A02</span>
+            <span class="slot-badge reserved">Reserved</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <button class="btn tiny" disabled>Not Available</button>
+          </div>
+        </article>
+
+        <article class="slot occupied reveal">
+          <div class="slot-top">
+            <span class="slot-id">A03</span>
+            <span class="slot-badge occupied">Occupied</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <button class="btn tiny" disabled>Not Available</button>
+          </div>
+        </article>
+
+        <article class="slot available reveal">
+          <div class="slot-top">
+            <span class="slot-id">A04</span>
+            <span class="slot-badge available">Available</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <a href="#book" class="btn tiny">Reserve</a>
+          </div>
+        </article>
+
+        <article class="slot available accessible reveal">
+          <div class="slot-top">
+            <span class="slot-id">B01</span>
+            <span class="slot-badge available">Available</span>
+          </div>
+          <div class="slot-features">
+            <span class="feature accessible" title="Accessible">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="4" r="1"></circle><path d="m18 19 1-7-6 1"></path><path d="m5 8 3-3 5.5 2-2.36 4.57"></path><path d="M15.3 12a5 5 0 1 1-5.18 0"></path><path d="M15 19h3"></path></svg>
+            </span>
+          </div>
+          <div class="slot-actions">
+            <a href="#book" class="btn tiny">Reserve</a>
+          </div>
+        </article>
+
+        <article class="slot reserved reveal">
+          <div class="slot-top">
+            <span class="slot-id">B02</span>
+            <span class="slot-badge reserved">Reserved</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <button class="btn tiny" disabled>Not Available</button>
+          </div>
+        </article>
+
+        <article class="slot occupied reveal">
+          <div class="slot-top">
+            <span class="slot-id">B03</span>
+            <span class="slot-badge occupied">Occupied</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <button class="btn tiny" disabled>Not Available</button>
+          </div>
+        </article>
+
+        <article class="slot available reveal">
+          <div class="slot-top">
+            <span class="slot-id">B04</span>
+            <span class="slot-badge available">Available</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <a href="#book" class="btn tiny">Reserve</a>
+          </div>
+        </article>
+
+        <article class="slot available reveal">
+          <div class="slot-top">
+            <span class="slot-id">C01</span>
+            <span class="slot-badge available">Available</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <a href="#book" class="btn tiny">Reserve</a>
+          </div>
+        </article>
+
+        <article class="slot reserved reveal">
+          <div class="slot-top">
+            <span class="slot-id">C02</span>
+            <span class="slot-badge reserved">Reserved</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <button class="btn tiny" disabled>Not Available</button>
+          </div>
+        </article>
+
+        <article class="slot occupied reveal">
+          <div class="slot-top">
+            <span class="slot-id">C03</span>
+            <span class="slot-badge occupied">Occupied</span>
+          </div>
+          <div class="slot-features"></div>
+          <div class="slot-actions">
+            <button class="btn tiny" disabled>Not Available</button>
+          </div>
+        </article>
+
+        <article class="slot available reveal">
+          <div class="slot-top">
+            <span class="slot-id">C04</span>
+            <span class="slot-badge available">Available</span>
+          </div>
+          <div class="slot-features">
+            <span class="feature ev" title="EV Charging">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18.88 15.58a3.87 3.87 0 0 1-7.76 0c0-2.14 1.73-3.88 3.88-3.88s3.88 1.74 3.88 3.88Z"></path><path d="M15 11.7V2"></path><path d="M12 2h6"></path></svg>
+            </span>
+          </div>
+          <div class="slot-actions">
+            <a href="#book" class="btn tiny">Reserve</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="book reveal">
+    <div class="container">
+      <h2>Book a Slot</h2>
+      <form class="form" action="#" method="get">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="yourname@gmail.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="vehicle">Vehicle Number</label>
+            <input id="vehicle" name="vehicle" type="text" placeholder="AB12 CD3456" required>
+          </div>
+          <div class="field">
+            <label for="level">Level</label>
+            <select id="level" name="level">
+              <option>Ground</option>
+              <option>Level 1</option>
+              <option>Level 2</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="slot">Preferred Slot</label>
+            <input id="slot" name="slot" type="text" placeholder="e.g., A01">
+          </div>
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="time-in">Check-in</label>
+            <input id="time-in" name="time_in" type="text" placeholder="e.g. 02:30 PM" required>
+          </div>
+          <div class="field">
+            <label for="time-out">Check-out (Auto)</label>
+            <input id="time-out" name="time_out" type="text" readonly class="auto-field">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="plan">Pricing Plan</label>
+            <select id="plan" name="plan">
+              <option value="hourly">Hourly (₹30/hr)</option>
+              <option value="day-pass" selected>Day Pass (₹200)</option>
+              <option value="monthly">Monthly (₹2500)</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend>Slot Type</legend>
+          <label class="radio">
+            <input type="radio" name="type" value="normal" checked>
+            <span>Normal</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="accessible">
+            <span>Accessible</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="ev">
+            <span>EV Charging</span>
+          </label>
+        </fieldset>
+
+        <div class="actions">
+          <button class="btn primary" type="submit">Confirm Reservation</button>
+          <a class="btn" href="#pricing">View Pricing</a>
+        </div>
+      </form>
+      <p class="form-note">This is a static demo page built with only HTML and CSS.</p>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing reveal">
+    <div class="container">
+      <h2>Pricing</h2>
+      <div class="pricing-cards">
+        <div class="price-card reveal-left">
+          <h3>Hourly</h3>
+          <p class="price"><span>₹</span>30</p>
+          <ul class="features">
+            <li>Base parking</li>
+            <li>First 15 minutes free</li>
+            <li>EV charging extra</li>
+          </ul>
+          <a class="btn plan-btn" href="#book" data-plan="hourly">Select Hourly</a>
+        </div>
+        <div class="price-card reveal">
+          <h3>Day Pass</h3>
+          <p class="price"><span>₹</span>200</p>
+          <ul class="features">
+            <li>Up to 12 hours</li>
+            <li>Priority spots</li>
+            <li>Free cancellations</li>
+          </ul>
+          <a class="btn primary plan-btn" href="#book" data-plan="day-pass">Select Day Pass</a>
+        </div>
+        <div class="price-card reveal-right">
+          <h3>Monthly</h3>
+          <p class="price"><span>₹</span>2500</p>
+          <ul class="features">
+            <li>Reserved bay</li>
+            <li>24/7 access</li>
+            <li>EV discount</li>
+          </ul>
+          <a class="btn plan-btn" href="#book" data-plan="monthly">Select Monthly</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact reveal">
+    <div class="container">
+      <h2>Contact</h2>
+      <div class="contact-inner">
+        <div class="reveal-left">
+          <p>Smart Parking Office</p>
+          <p>Campus Main Gate, Block A</p>
+          <p>Phone: +91-90000-12345</p>
+          <p>Email: parking@college.edu</p>
+        </div>
+        <div class="cta reveal-right">
+          <a class="btn primary" href="#book">Reserve Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand tiny-brand">
+        <span class="brand-mark">P</span>
+        <span class="brand-name">SmartPark AI</span>
+      </div>
+      <p>© 2026 SmartPark AI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Payment Modal -->
+  <div id="payment-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button id="close-modal" class="close-btn">&times;</button>
+      <div class="modal-header">
+        <h2>Secure Payment</h2>
+        <p>Scan the QR code to complete your reservation</p>
+      </div>
+      <div class="scanner-container">
+        <div class="scanner-frame">
+          <div class="scanner-line"></div>
+          <!-- Professional QR Placeholder -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=SmartParkReservation" alt="Payment QR Code" class="qr-code">
+        </div>
+      </div>
+      <div class="payment-details">
+        <div class="pay-row">
+          <span>Amount to Pay:</span>
+          <span id="modal-amount" class="amount">₹0.00</span>
+        </div>
+        <div class="booking-qr-container">
+          <img id="booking-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=PENDING" alt="Booking QR" style="margin-top:10px;" />
+        </div>
+        <div class="pay-row">
+          <span>Reservation:</span>
+          <span id="modal-slot-id">---</span>
+        </div>
+        <div class="pay-row">
+          <span>Booking ID:</span>
+          <span id="modal-booking-id">---</span>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <p class="secure-text">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          Secure SSL Encrypted Payment
+        </p>
+        <button id="verify-payment" class="btn primary full-width">I've Made the Payment</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
